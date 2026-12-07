@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf50e15166374e443a7abab44c45d719, type: 3}
+  m_Name: Sylva1HiveRules
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceConvoyWar.Core.HiveMapRulesTable
+  mapId: 1
+  standardGroupPrefabs:
+  - {fileID: 3496973500471910968, guid: 7e477a70d6f4e434483f382a8bdad1ce, type: 3}
+  - {fileID: 155291895662644070, guid: 09d4ab82deb5b3345b2158267626e345, type: 3}
+  - {fileID: 6293611091622100934, guid: 522d71e3ef403cb429c1c3b13875c9b8, type: 3}
+  - {fileID: 7923317786998097569, guid: 2a055dd95e9f93e4e97fed2139b00667, type: 3}
+  - {fileID: 5042773393953281595, guid: abfdf07310fbda8468bf38d02569f727, type: 3}
+  standardSoloPrefabs:
+  - {fileID: 7523530200527686908, guid: 197e9dbdab236cf42b5d52dc4dccab6b, type: 3}
+  - {fileID: 6720023207149066704, guid: 537137d32f794ea45a84f64947644a8b, type: 3}
+  baseGroupSpawnIntervalSeconds: 45
+  baseSoloSpawnIntervalSeconds: 60
+  baseGroupSize: 15
+  specialEvents:
+  - eventName: ChargerDay
+    eventType: 1
+    dailyTriggerProbability: 0.1
+    exclusiveCreaturePrefab: {fileID: 3162257330845772605, guid: a3181125fe07fb7489749af70d01610c, type: 3}
+    waveGroupSize: 32
+    formation: 1
+    spawnIntervalGameHours: 1
+    leapAttackRangeMeters: 10
+    groupSpawnRateMultiplier: 0
+    groupSizeMultiplier: 0
+    soloSpawnRateMultiplier: 0
+  - eventName: Frenzy
+    eventType: 2
+    dailyTriggerProbability: 0.11
+    exclusiveCreaturePrefab: {fileID: 0}
+    waveGroupSize: 0
+    formation: 0
+    spawnIntervalGameHours: 0
+    leapAttackRangeMeters: 0
+    groupSpawnRateMultiplier: 33
+    groupSizeMultiplier: 33
+    soloSpawnRateMultiplier: 33

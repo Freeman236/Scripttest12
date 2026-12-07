@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ec0e12c3f7824b4a8c9d74449e3145b, type: 3}
+  m_Name: DefaultKarmaRules
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceConvoyWar.Core.KarmaChaosRulesTable
+  chaosTriggerThreshold: 25
+  karmaLevel2Threshold: 250
+  karmaLevel3Threshold: 600
+  preferredBranchBonusChance: 0.05
+  karmaLookDeathInTheEye: 15
+  karmaSaveOrEvacuateWounded: 20
+  karmaSurviveFullDayBonus: 30
+  karmaCommandMissionSuccess: 40
+  karmaPenaltyCorpseAbandoned: 10
+  karmaPenaltyVehicleLost: 25
+  chaosGainFriendlyFire: 15
+  chaosGainDesertion: 10
+  chaosGainCommandMissionFailed: 20
+  chaosErosionPerTickWhenOverThreshold: 2
+  chaosRemovedPerRedemptionAction: 10
+  chaosRemovedPerMinuteSurvivedInRedemption: 2
+  purgatoryBattleRoyaleMinPlayers: 25
